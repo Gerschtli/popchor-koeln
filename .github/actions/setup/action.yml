@@ -9,7 +9,7 @@ runs:
       uses: cachix/install-nix-action@v32
 
     - name: Setup cachix
-      uses: cachix/cachix-action@v17
+      uses: cachix/cachix-action@v18
       with:
         name: gerschtli
         authToken: ${{ inputs.CACHIX_AUTH_TOKEN }}
